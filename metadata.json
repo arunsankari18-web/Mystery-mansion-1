@@ -1,0 +1,6 @@
+{
+  "name": "Mystery Mansion – The Hidden Secrets",
+  "description": "An atmospheric 2D mystery adventure puzzle game built with Phaser.js. Explore five haunted rooms, gather clues, solve antique locks, and uncover Blackwood Mansion's hidden truth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
